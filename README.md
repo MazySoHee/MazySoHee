@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Hi%2C%20I'm%20Mazy&fontSize=48&fontColor=ffffff" width="100%" alt="Hi, I'm Mazy" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Hi%2C%20I'm%20Mazy&fontSize=48&fontColor=ffffff" width="100%" alt="Hi, I'm adam.yb" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=Web+Developer;GIS+Enthusiast;Informatics+Student" alt="Web Developer, GIS Enthusiast, Informatics Student" />
