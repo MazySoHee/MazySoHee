@@ -1,24 +1,40 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Hi%2C%20I'm%20Mazy&fontSize=48&fontColor=ffffff" width="100%" alt="Hi, I'm adam.yb" />
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6366f1,100:22d3ee&height=220&section=header&text=Hi%2C%20I'm%20Mazy&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Web%20Developer%20%C2%B7%20GIS%20Enthusiast&descSize=18&descAlignY=57&animation=fadeIn" width="100%" alt="Hi, I'm Mazy. Web Developer and GIS Enthusiast" />
+</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=500&lines=Web+Developer;GIS+Enthusiast;Informatics+Student" alt="Web Developer, GIS Enthusiast, Informatics Student" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=6366F1&center=true&vCenter=true&width=560&height=30&lines=Informatics+Engineering+student+at+UNISKA+MAB;Building+web+and+GIS+applications;Based+in+South+Kalimantan%2C+Indonesia" alt="Informatics Engineering student at UNISKA MAB, building web and GIS applications, based in South Kalimantan, Indonesia" />
 </p>
 
-### 🚀 About me
-- 🎓 Informatics Engineering student at UNISKA MAB
-- 📍 South Kalimantan, Indonesia
-- 🌐 Focused on web development and GIS applications
+<h2 align="center">Tech Stack</h2>
 
-### 🛠️ Tech stack
-<p>
-  <img src="https://skillicons.dev/icons?i=java,ts,php,laravel,js,html,nextjs,supabase,mysql,git" alt="Java, TypeScript, PHP, Laravel, JavaScript, HTML, Next.js, Supabase, MySQL, Git" />
+<p align="center"><sub><b>LANGUAGES</b></sub><br />
+  <img src="https://skillicons.dev/icons?i=java,ts,js,php,html&theme=dark" alt="Java, TypeScript, JavaScript, PHP, HTML" />
+</p>
+<p align="center"><sub><b>FRAMEWORKS, DATA AND TOOLS</b></sub><br />
+  <img src="https://skillicons.dev/icons?i=laravel,nextjs,supabase,mysql,git&theme=dark" alt="Laravel, Next.js, Supabase, MySQL, Git" />
 </p>
 
-### 📌 Featured projects
-| Project | About |
-|---|---|
-| [wasit-mini-agent](https://github.com/MazySoHee/wasit-mini-agent) | Anchor Finder, running on Stellar mainnet |
-| [laundry-kinclong](https://github.com/MazySoHee/laundry-kinclong) | Digital laundry system built with Next.js and Supabase |
-| [stellar-tipjar](https://github.com/MazySoHee/stellar-tipjar) | Tip jar app on Stellar |
+<h2 align="center">Featured Projects</h2>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="" />
+<table>
+<tr>
+<td width="33%" valign="top">
+<h3 align="center"><a href="https://github.com/MazySoHee/wasit-mini-agent">Wasit Mini Agent</a></h3>
+<p align="center">Anchor Finder, running on Stellar mainnet</p>
+<p align="center"><img src="https://img.shields.io/badge/JavaScript-6366f1?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" /> <img src="https://img.shields.io/badge/Stellar-0f172a?style=flat-square&logo=stellar&logoColor=white" alt="Stellar" /></p>
+</td>
+<td width="33%" valign="top">
+<h3 align="center"><a href="https://github.com/MazySoHee/laundry-kinclong">Laundry Kinclong</a></h3>
+<p align="center">Digital laundry system for daily operations</p>
+<p align="center"><img src="https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/Supabase-6366f1?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" /></p>
+</td>
+<td width="33%" valign="top">
+<h3 align="center"><a href="https://github.com/MazySoHee/stellar-tipjar">Stellar Tip Jar</a></h3>
+<p align="center">Tip jar app on Stellar</p>
+<p align="center"><img src="https://img.shields.io/badge/JavaScript-6366f1?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" /> <img src="https://img.shields.io/badge/Stellar-0f172a?style=flat-square&logo=stellar&logoColor=white" alt="Stellar" /></p>
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:6366f1,100:22d3ee&height=110&section=footer" width="100%" alt="" />
