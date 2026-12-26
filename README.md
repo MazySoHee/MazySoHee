@@ -38,9 +38,9 @@
 <p align="center"><img src="https://img.shields.io/badge/JavaScript-6366f1?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" /> <img src="https://img.shields.io/badge/Stellar-0f172a?style=flat-square&logo=stellar&logoColor=white" alt="Stellar" /></p>
 </td>
 <td width="50%" valign="top">
-<h3 align="center">Sakuria</h3>
-<p align="center">Personal budgeting app, UI designed in Figma</p>
-<p align="center"><img src="https://img.shields.io/badge/Figma-6366f1?style=flat-square&logo=figma&logoColor=white" alt="Figma" /></p>
+<h3 align="center"><a href="https://github.com/MazySoHee/sakuria">Sakuria</a></h3>
+<p align="center">Mobile-first personal finance web app</p>
+<p align="center"><img src="https://img.shields.io/badge/Laravel-6366f1?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" /> <img src="https://img.shields.io/badge/PHP-0f172a?style=flat-square&logo=php&logoColor=white" alt="PHP" /></p>
 </td>
 </tr>
 </table>
