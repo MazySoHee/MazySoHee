@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner-adam.jpg" width="100%" alt="Hi, I'm adam.yb. Web Developer and GIS Enthusiast" />
+  <img src="banner-adam.gif" width="100%" alt="Hi, I'm adam.yb. Web Developer and GIS Enthusiast" />
 </p>
 
 <p align="center">
