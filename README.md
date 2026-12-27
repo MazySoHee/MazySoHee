@@ -6,6 +6,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=EF4444&center=true&vCenter=true&width=560&height=30&lines=Informatics+Engineering+student+at+UNISKA+MAB;Building+web+and+GIS+applications;Based+in+South+Kalimantan%2C+Indonesia" alt="Informatics Engineering student at UNISKA MAB, building web and GIS applications, based in South Kalimantan, Indonesia" />
 </p>
 
+<p align="center">
+  <img src="IMG_6401.png" width="100%" alt="Anime scene: a lone figure watching the sunset over the sea" />
+</p>
+
 <h2 align="center">Tech Stack</h2>
 
 <p align="center"><sub><b>LANGUAGES</b></sub><br />
