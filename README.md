@@ -1,13 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0b0f,50:7f1d1d,100:312e81&height=220&section=header&text=Hi%2C%20I'm%20Mazy&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Web%20Developer%20%C2%B7%20GIS%20Enthusiast&descSize=18&descAlignY=57&animation=fadeIn" width="100%" alt="Hi, I'm Mazy. Web Developer and GIS Enthusiast" />
+  <img src="banner-adam.jpg" width="100%" alt="Hi, I'm adam.yb. Web Developer and GIS Enthusiast" />
 </p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=EF4444&center=true&vCenter=true&width=560&height=30&lines=Informatics+Engineering+student+at+UNISKA+MAB;Building+web+and+GIS+applications;Based+in+South+Kalimantan%2C+Indonesia" alt="Informatics Engineering student at UNISKA MAB, building web and GIS applications, based in South Kalimantan, Indonesia" />
-</p>
-
-<p align="center">
-  <img src="IMG_6401.png" width="100%" alt="Anime scene: a lone figure watching the sunset over the sea" />
 </p>
 
 <h2 align="center">Tech Stack</h2>
